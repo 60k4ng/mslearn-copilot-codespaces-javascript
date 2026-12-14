@@ -74,3 +74,16 @@ The prompts uses `@workspace` which is a special feature of GitHub Copilot chat 
 Your site should already be running in your Codespace, and the change will reload onto the page automatically. To see them, hover over one of your social media icons in the footer to see the magic!
 
 Congratulations, through the exercise, you have use GitHub Copilot to generate code and also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
+
+## Running this personalised portfolio
+
+From the repository root, run:
+
+```bash
+npm install
+npm start
+```
+
+Open http://localhost:1234 (or forward port 1234 in Codespaces). Parcel builds the React app and reloads it when source files change. Hover over the GitHub icon in the footer to see the animation. Stop the development server with Ctrl+C.
+
+The M08 changes were implemented using the manual alternative; runtime verification remains outstanding.
